@@ -1,0 +1,11 @@
+{
+  "name": "tungsten-pipes",
+  "version": "1.0.0",
+  "title" : "Tungsten Pipes",
+  "author": "Atomized",
+  "contact": "https://github.com/ProgrammaticDissonance/tungsten-pipes",
+  "homepage": "https://github.com/ProgrammaticDissonance/tungsten-pipes",
+  "description": "Adds tungsten pipes that are required to handle lava and molten metals.\n\nYou can insert fluid from iron pipes into tungsten ones with a pump.",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1.0", "space-age >= 2.1.0"]
+}
