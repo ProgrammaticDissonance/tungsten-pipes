@@ -1,0 +1,18 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+  Features:
+    - Initial release
+    - Added tungsten pipes and tungsten underground pipes, which can carry lava, molten fluids and any other fluid.
+    - Added tungsten offshore pumps which are used to extract lava.
+    - Foundries can only be connected to the molten connection category.
+    - Offshore pumps now can't extract lava.
+    - Pumps can output fluids into the molten connection category, this makes it possible to transfer any fluid into tungsten pipes.
+  Graphics:
+    - Added tungsten offshore pump textures.
+    - Added tungsten underground pipe textures.
+    - Added tungsten pipe textures.
+    - Added tungsten pipe covers textures.
+    - Foundries have their pipe connection textures changed to look more similar to tungsten pipes.
+  Locale:
+    - Added English localization.
+    - Added Spanish (Spain) localization.
