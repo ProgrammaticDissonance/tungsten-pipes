@@ -1,0 +1,4 @@
+This is a file that indicates the color that has been used to represent a material.
+Used when making recolors of items to keep things consistent.
+
+tungsten: #77678b
