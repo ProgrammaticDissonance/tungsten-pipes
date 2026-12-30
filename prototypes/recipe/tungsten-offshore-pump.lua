@@ -4,9 +4,8 @@ return {
   categories = { "metallurgy" },
   enabled = false,
   ingredients = {
-    { type = "item", name = "electric-engine-unit", amount = 2 },
-    { type = "item", name = "tungsten-pipe", amount = 3 },
-    { type = "item", name = "advanced-circuit", amount = 1 }
+    { type = "item", name = "iron-gear-wheel", amount = 2 },
+    { type = "item", name = "tungsten-pipe", amount = 3 }
   },
   results = {
     { type = "item", name = "tungsten-offshore-pump", amount = 1 }
