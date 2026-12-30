@@ -6,6 +6,8 @@ tungsten_pipe_to_ground.minable.result = "tungsten-pipe-to-ground"
 tungsten_pipe_to_ground.fast_replaceable_group = "tungsten-pipe"
 tungsten_pipe_to_ground.heating_energy = "500kW"
 tungsten_pipe_to_ground.fluid_box.max_pipeline_extent = 160
+tungsten_pipe_to_ground.corpse = "tungsten-pipe-to-ground-remnants"
+tungsten_pipe_to_ground.icon = "__tungsten-pipes__/graphics/icons/tungsten-pipe-to-ground.png"
 
 for _, connection in pairs(tungsten_pipe_to_ground.fluid_box.pipe_connections) do
   connection.connection_category = { "molten" }

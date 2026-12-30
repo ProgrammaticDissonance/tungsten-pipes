@@ -1,4 +1,8 @@
 data:extend({
+  require("prototypes.corpse.tungsten-offshore-pump-remnants"),
+  require("prototypes.corpse.tungsten-pipe-remnants"),
+  require("prototypes.corpse.tungsten-pipe-to-ground-remnants"),
+
   require("prototypes.entity.tungsten-offshore-pump"),
   require("prototypes.item.tungsten-offshore-pump"),
   require("prototypes.recipe.tungsten-offshore-pump"),

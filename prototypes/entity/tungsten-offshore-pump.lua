@@ -7,6 +7,7 @@ tungsten_offshore_pump.fast_replaceable_group = "lava-offshore-pump"
 tungsten_offshore_pump.heating_energy = "50kW"
 tungsten_offshore_pump.tile_buildability_rules[1].colliding_tiles.layers = { lava_tile = true }
 tungsten_offshore_pump.tile_buildability_rules[2].required_tiles.layers = { lava_tile = true }
+tungsten_offshore_pump.corpse = "tungsten-offshore-pump-remnants"
 
 for _, connection in pairs(tungsten_offshore_pump.fluid_box.pipe_connections) do
   connection.connection_category = { "molten" }
