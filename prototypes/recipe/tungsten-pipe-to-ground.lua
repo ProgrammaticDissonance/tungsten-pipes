@@ -1,6 +1,7 @@
 return {
   type = "recipe",
   name = "tungsten-pipe-to-ground",
+  categories = { "metallurgy" },
   enabled = false,
   ingredients = {
     { type = "item", name = "tungsten-pipe", amount = 8 },

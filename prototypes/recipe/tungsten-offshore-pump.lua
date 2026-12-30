@@ -1,6 +1,7 @@
 return {
   type = "recipe",
   name = "tungsten-offshore-pump",
+  categories = { "metallurgy" },
   enabled = false,
   ingredients = {
     { type = "item", name = "electric-engine-unit", amount = 2 },
